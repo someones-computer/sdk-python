@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 **status** | **str** |  | [optional] [default to 'unreachable']
 **last_seen_at** | **datetime** |  | [optional] 
 **last_error** | **str** | Why the last probe failed, kept so an operator can tell a revoked token from a dead host without re-running anything. Cleared on success. | [optional] 
-**version** | **Dict[str, Optional[str]]** | Observed &#x60;GET /version&#x60; snapshot (release, repoid). Observed state, so it is whatever the last probe saw and is never authoritative. | [optional] 
+**version** | **Dict[str, Optional[object]]** | Observed &#x60;GET /version&#x60; snapshot (release, repoid). Observed state, so it is whatever the last probe saw and is never authoritative. | [optional] 
 **template_vmid** | **int** | The vmid of the Alpine template &#x60;app:proxmox:template&#x60; last built here, or null if it has never been run against this endpoint. This is what makes a template&#39;s existence something the app can answer without an SSH session and a &#x60;qm list&#x60; — the gap that sent an operator to do exactly that. | [optional] [readonly] 
 **template_alpine_version** | **str** | The Alpine version baked into {@see $templateVmid}, e.g. &#x60;3.23.0&#x60;. | [optional] [readonly] 
 **template_built_at** | **datetime** |  | [optional] [readonly] 
