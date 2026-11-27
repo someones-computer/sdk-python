@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 **name** | **str** |  | [default to '']
 **kind** | **str** |  | 
 **version** | **str** | Null takes the game&#39;s default version. | [optional] 
-**settings** | **Dict[str, Optional[str]]** | The fields of the game&#39;s settings schema. A field left out takes its default. | [optional] 
+**settings** | **Dict[str, Optional[object]]** | The fields of the game&#39;s settings schema. A field left out takes its default. | [optional] 
 **volume** | **str** | The slug of an unused volume in the organization. Null makes a new volume named like the server. | [optional] 
 
 ## Example

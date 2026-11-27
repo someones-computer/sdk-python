@@ -45,7 +45,7 @@ class TestMachine(unittest.TestCase):
                     last_seen_at = datetime.datetime.strptime('2013-10-20 19:20:30.00', '%Y-%m-%d %H:%M:%S.%f'), 
                     last_error = '', 
                     version = {
-                        'key' : ''
+                        'key' : null
                         }, 
                     template_vmid = 56, 
                     template_alpine_version = '', 
