@@ -27,7 +27,7 @@ class GameServerGameServerSettingsInputJsonMergePatch(BaseModel):
     """
     Replace the settings, and optionally the version, of a game server. A running server restarts to apply them.
     """ # noqa: E501
-    settings: Optional[Dict[str, Any]] = None
+    settings: Optional[Dict[str, Optional[StrictStr]]] = None
     version: Optional[StrictStr] = None
     __properties: ClassVar[List[str]] = ["settings", "version"]
 

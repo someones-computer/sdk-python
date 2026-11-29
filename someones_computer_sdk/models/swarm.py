@@ -39,7 +39,7 @@ class Swarm(BaseModel):
     public_host: Optional[StrictStr] = Field(default=None, description="The address a client *outside* the cluster reaches this context's published ports on — a hostname or an IP, no scheme and no port.", alias="publicHost")
     roles: Optional[List[StrictStr]] = Field(default=None, description="What this context is used for — builds, runtime, or both. Stored as the enum's string values rather than a relation: it is a small fixed set, and a json column needs no join to answer \"where can I build?\".")
     last_seen_at: Optional[datetime] = Field(default=None, alias="lastSeenAt")
-    capacity: Optional[Dict[str, Any]] = Field(default=None, description="Observed capacity snapshot (cpu/mem/nodes), reconciled from the swarm — whatever {@see \\App\\Service\\Swarm\\SwarmHealth::$capacity} carried at the last successful probe.")
+    capacity: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Observed capacity snapshot (cpu/mem/nodes), reconciled from the swarm — whatever {@see \\App\\Service\\Swarm\\SwarmHealth::$capacity} carried at the last successful probe.")
     labels: Optional[Dict[str, StrictStr]] = None
     ingress_installed_at: Optional[datetime] = Field(default=None, description="When {@see \\App\\Service\\Ingress\\TraefikInstaller} last stood up (or confirmed) the edge on this context, dispatched automatically once it becomes a platform-owned runtime context.", alias="ingressInstalledAt")
     ingress_error: Optional[StrictStr] = Field(default=None, description="What the last automatic install attempt said, when it failed. Cleared on a success so the row never shows a stale complaint next to a working edge.", alias="ingressError")

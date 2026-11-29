@@ -33,7 +33,7 @@ class GameServerGameServerInput(BaseModel):
     name: Annotated[str, Field(strict=True, max_length=120)]
     kind: Optional[StrictStr]
     version: Optional[StrictStr] = Field(default=None, description="Null takes the game's default version.")
-    settings: Optional[Dict[str, Any]] = Field(default=None, description="The fields of the game's settings schema. A field left out takes its default.")
+    settings: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="The fields of the game's settings schema. A field left out takes its default.")
     volume: Optional[StrictStr] = Field(default=None, description="The slug of an unused volume in the organization. Null makes a new volume named like the server.")
     __properties: ClassVar[List[str]] = ["organization", "slug", "name", "kind", "version", "settings", "volume"]
 
