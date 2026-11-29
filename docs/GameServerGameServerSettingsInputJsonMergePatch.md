@@ -6,7 +6,7 @@ Replace the settings, and optionally the version, of a game server. A running se
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**settings** | **Dict[str, Optional[object]]** |  | [optional] 
+**settings** | **Dict[str, Optional[str]]** |  | [optional] 
 **version** | **str** |  | [optional] 
 
 ## Example

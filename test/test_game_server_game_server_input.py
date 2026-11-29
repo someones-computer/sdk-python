@@ -41,7 +41,7 @@ class TestGameServerGameServerInput(unittest.TestCase):
                 kind = 'minecraft',
                 version = '',
                 settings = {
-                    'key' : null
+                    'key' : ''
                     },
                 volume = ''
             )

@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 **node_id** | **str** | The swarm-assigned node id. | [optional] 
 **hostname** | **str** |  | [optional] 
 **state** | **str** |  | [optional] 
-**capacity** | **Dict[str, Optional[object]]** | This node&#39;s share of the cluster&#39;s capacity, as the reconciler read it. | [optional] 
+**capacity** | **Dict[str, Optional[str]]** | This node&#39;s share of the cluster&#39;s capacity, as the reconciler read it. | [optional] 
 **id** | **UUID** |  | [optional] [readonly] 
 **created_at** | **datetime** |  | [optional] [readonly] 
 **updated_at** | **datetime** |  | [optional] [readonly] 

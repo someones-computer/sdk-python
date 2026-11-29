@@ -46,7 +46,7 @@ class TestSwarmJsonMergePatch(unittest.TestCase):
                     ],
                 last_seen_at = datetime.datetime.strptime('2013-10-20 19:20:30.00', '%Y-%m-%d %H:%M:%S.%f'),
                 capacity = {
-                    'key' : null
+                    'key' : ''
                     },
                 labels = {
                     'key' : ''
@@ -63,7 +63,7 @@ class TestSwarmJsonMergePatch(unittest.TestCase):
                         hostname = '', 
                         state = '', 
                         capacity = {
-                            'key' : null
+                            'key' : ''
                             }, 
                         id = '', 
                         created_at = datetime.datetime.strptime('2013-10-20 19:20:30.00', '%Y-%m-%d %H:%M:%S.%f'), 
@@ -81,7 +81,7 @@ class TestSwarmJsonMergePatch(unittest.TestCase):
                             last_seen_at = datetime.datetime.strptime('2013-10-20 19:20:30.00', '%Y-%m-%d %H:%M:%S.%f'), 
                             last_error = '', 
                             version = {
-                                'key' : null
+                                'key' : ''
                                 }, 
                             template_vmid = 56, 
                             template_alpine_version = '', 

@@ -37,7 +37,7 @@ class ProxmoxInstance(BaseModel):
     status: Optional[StrictStr] = 'unreachable'
     last_seen_at: Optional[datetime] = Field(default=None, alias="lastSeenAt")
     last_error: Optional[StrictStr] = Field(default=None, description="Why the last probe failed, kept so an operator can tell a revoked token from a dead host without re-running anything. Cleared on success.", alias="lastError")
-    version: Optional[Dict[str, Any]] = Field(default=None, description="Observed `GET /version` snapshot (release, repoid). Observed state, so it is whatever the last probe saw and is never authoritative.")
+    version: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="Observed `GET /version` snapshot (release, repoid). Observed state, so it is whatever the last probe saw and is never authoritative.")
     template_vmid: Optional[StrictInt] = Field(default=None, description="The vmid of the Alpine template `app:proxmox:template` last built here, or null if it has never been run against this endpoint. This is what makes a template's existence something the app can answer without an SSH session and a `qm list` — the gap that sent an operator to do exactly that.", alias="templateVmid")
     template_alpine_version: Optional[StrictStr] = Field(default=None, description="The Alpine version baked into {@see $templateVmid}, e.g. `3.23.0`.", alias="templateAlpineVersion")
     template_built_at: Optional[datetime] = Field(default=None, alias="templateBuiltAt")

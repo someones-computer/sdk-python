@@ -40,7 +40,7 @@ class TestSwarmNode(unittest.TestCase):
                 hostname = '',
                 state = '',
                 capacity = {
-                    'key' : null
+                    'key' : ''
                     },
                 id = '',
                 created_at = datetime.datetime.strptime('2013-10-20 19:20:30.00', '%Y-%m-%d %H:%M:%S.%f'),
