@@ -33,7 +33,7 @@ class SwarmNode(BaseModel):
     node_id: Optional[StrictStr] = Field(default=None, description="The swarm-assigned node id.", alias="nodeId")
     hostname: Optional[StrictStr] = None
     state: Optional[StrictStr] = None
-    capacity: Optional[Dict[str, Optional[StrictStr]]] = Field(default=None, description="This node's share of the cluster's capacity, as the reconciler read it.")
+    capacity: Optional[Dict[str, Any]] = Field(default=None, description="This node's share of the cluster's capacity, as the reconciler read it.")
     id: Optional[UUID] = None
     created_at: Optional[datetime] = Field(default=None, alias="createdAt")
     updated_at: Optional[datetime] = Field(default=None, alias="updatedAt")

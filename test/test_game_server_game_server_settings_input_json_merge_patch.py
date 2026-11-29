@@ -36,7 +36,7 @@ class TestGameServerGameServerSettingsInputJsonMergePatch(unittest.TestCase):
         if include_optional:
             return GameServerGameServerSettingsInputJsonMergePatch(
                 settings = {
-                    'key' : ''
+                    'key' : null
                     },
                 version = ''
             )
