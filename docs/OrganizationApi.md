@@ -285,8 +285,8 @@ with someones_computer_sdk.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = someones_computer_sdk.OrganizationApi(api_client)
     page = 1 # int | The collection page number (optional) (default to 1)
-    slug = 'slug_example' # str |  (optional)
-    slug2 = ['slug_example'] # List[str] |  (optional)
+    slug = 'slug_example' # str | Only the organization with this exact slug. (optional)
+    slug2 = ['slug_example'] # List[str] | Only the organization with this exact slug. (optional)
 
     try:
         # Retrieves the collection of Organization resources.
@@ -305,8 +305,8 @@ with someones_computer_sdk.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **page** | **int**| The collection page number | [optional] [default to 1]
- **slug** | **str**|  | [optional] 
- **slug2** | [**List[str]**](str.md)|  | [optional] 
+ **slug** | **str**| Only the organization with this exact slug. | [optional] 
+ **slug2** | [**List[str]**](str.md)| Only the organization with this exact slug. | [optional] 
 
 ### Return type
 
