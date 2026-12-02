@@ -857,12 +857,12 @@ class ApplicationApi:
     def applications_list(
         self,
         page: Annotated[Optional[StrictInt], Field(description="The collection page number")] = None,
-        slug: Optional[StrictStr] = None,
-        slug2: Optional[List[StrictStr]] = None,
-        organization: Optional[StrictStr] = None,
-        organization2: Optional[List[StrictStr]] = None,
-        organization_slug: Optional[StrictStr] = None,
-        organization_slug2: Optional[List[StrictStr]] = None,
+        slug: Annotated[Optional[StrictStr], Field(description="Only applications with this exact slug.")] = None,
+        slug2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only applications with this exact slug.")] = None,
+        organization: Annotated[Optional[StrictStr], Field(description="Only applications of this organization, by IRI.")] = None,
+        organization2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only applications of this organization, by IRI.")] = None,
+        organization_slug: Annotated[Optional[StrictStr], Field(description="Only applications of the organization with this exact slug.")] = None,
+        organization_slug2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only applications of the organization with this exact slug.")] = None,
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -882,17 +882,17 @@ class ApplicationApi:
 
         :param page: The collection page number
         :type page: int
-        :param slug: 
+        :param slug: Only applications with this exact slug.
         :type slug: str
-        :param slug2: 
+        :param slug2: Only applications with this exact slug.
         :type slug2: List[str]
-        :param organization: 
+        :param organization: Only applications of this organization, by IRI.
         :type organization: str
-        :param organization2: 
+        :param organization2: Only applications of this organization, by IRI.
         :type organization2: List[str]
-        :param organization_slug: 
+        :param organization_slug: Only applications of the organization with this exact slug.
         :type organization_slug: str
-        :param organization_slug2: 
+        :param organization_slug2: Only applications of the organization with this exact slug.
         :type organization_slug2: List[str]
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
@@ -948,12 +948,12 @@ class ApplicationApi:
     def applications_list_with_http_info(
         self,
         page: Annotated[Optional[StrictInt], Field(description="The collection page number")] = None,
-        slug: Optional[StrictStr] = None,
-        slug2: Optional[List[StrictStr]] = None,
-        organization: Optional[StrictStr] = None,
-        organization2: Optional[List[StrictStr]] = None,
-        organization_slug: Optional[StrictStr] = None,
-        organization_slug2: Optional[List[StrictStr]] = None,
+        slug: Annotated[Optional[StrictStr], Field(description="Only applications with this exact slug.")] = None,
+        slug2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only applications with this exact slug.")] = None,
+        organization: Annotated[Optional[StrictStr], Field(description="Only applications of this organization, by IRI.")] = None,
+        organization2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only applications of this organization, by IRI.")] = None,
+        organization_slug: Annotated[Optional[StrictStr], Field(description="Only applications of the organization with this exact slug.")] = None,
+        organization_slug2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only applications of the organization with this exact slug.")] = None,
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -973,17 +973,17 @@ class ApplicationApi:
 
         :param page: The collection page number
         :type page: int
-        :param slug: 
+        :param slug: Only applications with this exact slug.
         :type slug: str
-        :param slug2: 
+        :param slug2: Only applications with this exact slug.
         :type slug2: List[str]
-        :param organization: 
+        :param organization: Only applications of this organization, by IRI.
         :type organization: str
-        :param organization2: 
+        :param organization2: Only applications of this organization, by IRI.
         :type organization2: List[str]
-        :param organization_slug: 
+        :param organization_slug: Only applications of the organization with this exact slug.
         :type organization_slug: str
-        :param organization_slug2: 
+        :param organization_slug2: Only applications of the organization with this exact slug.
         :type organization_slug2: List[str]
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
@@ -1039,12 +1039,12 @@ class ApplicationApi:
     def applications_list_without_preload_content(
         self,
         page: Annotated[Optional[StrictInt], Field(description="The collection page number")] = None,
-        slug: Optional[StrictStr] = None,
-        slug2: Optional[List[StrictStr]] = None,
-        organization: Optional[StrictStr] = None,
-        organization2: Optional[List[StrictStr]] = None,
-        organization_slug: Optional[StrictStr] = None,
-        organization_slug2: Optional[List[StrictStr]] = None,
+        slug: Annotated[Optional[StrictStr], Field(description="Only applications with this exact slug.")] = None,
+        slug2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only applications with this exact slug.")] = None,
+        organization: Annotated[Optional[StrictStr], Field(description="Only applications of this organization, by IRI.")] = None,
+        organization2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only applications of this organization, by IRI.")] = None,
+        organization_slug: Annotated[Optional[StrictStr], Field(description="Only applications of the organization with this exact slug.")] = None,
+        organization_slug2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only applications of the organization with this exact slug.")] = None,
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -1064,17 +1064,17 @@ class ApplicationApi:
 
         :param page: The collection page number
         :type page: int
-        :param slug: 
+        :param slug: Only applications with this exact slug.
         :type slug: str
-        :param slug2: 
+        :param slug2: Only applications with this exact slug.
         :type slug2: List[str]
-        :param organization: 
+        :param organization: Only applications of this organization, by IRI.
         :type organization: str
-        :param organization2: 
+        :param organization2: Only applications of this organization, by IRI.
         :type organization2: List[str]
-        :param organization_slug: 
+        :param organization_slug: Only applications of the organization with this exact slug.
         :type organization_slug: str
-        :param organization_slug2: 
+        :param organization_slug2: Only applications of the organization with this exact slug.
         :type organization_slug2: List[str]
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
@@ -1140,9 +1140,9 @@ class ApplicationApi:
         _host = None
 
         _collection_formats: Dict[str, str] = {
-            'slug[]': 'multi',
-            'organization[]': 'multi',
-            'organization.slug[]': 'multi',
+            'slug[]': 'csv',
+            'organization[]': 'csv',
+            'organization.slug[]': 'csv',
         }
 
         _path_params: Dict[str, str] = {}

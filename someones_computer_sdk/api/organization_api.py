@@ -857,8 +857,8 @@ class OrganizationApi:
     def organizations_list(
         self,
         page: Annotated[Optional[StrictInt], Field(description="The collection page number")] = None,
-        slug: Optional[StrictStr] = None,
-        slug2: Optional[List[StrictStr]] = None,
+        slug: Annotated[Optional[StrictStr], Field(description="Only the organization with this exact slug.")] = None,
+        slug2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only the organization with this exact slug.")] = None,
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -878,9 +878,9 @@ class OrganizationApi:
 
         :param page: The collection page number
         :type page: int
-        :param slug: 
+        :param slug: Only the organization with this exact slug.
         :type slug: str
-        :param slug2: 
+        :param slug2: Only the organization with this exact slug.
         :type slug2: List[str]
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
@@ -932,8 +932,8 @@ class OrganizationApi:
     def organizations_list_with_http_info(
         self,
         page: Annotated[Optional[StrictInt], Field(description="The collection page number")] = None,
-        slug: Optional[StrictStr] = None,
-        slug2: Optional[List[StrictStr]] = None,
+        slug: Annotated[Optional[StrictStr], Field(description="Only the organization with this exact slug.")] = None,
+        slug2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only the organization with this exact slug.")] = None,
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -953,9 +953,9 @@ class OrganizationApi:
 
         :param page: The collection page number
         :type page: int
-        :param slug: 
+        :param slug: Only the organization with this exact slug.
         :type slug: str
-        :param slug2: 
+        :param slug2: Only the organization with this exact slug.
         :type slug2: List[str]
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
@@ -1007,8 +1007,8 @@ class OrganizationApi:
     def organizations_list_without_preload_content(
         self,
         page: Annotated[Optional[StrictInt], Field(description="The collection page number")] = None,
-        slug: Optional[StrictStr] = None,
-        slug2: Optional[List[StrictStr]] = None,
+        slug: Annotated[Optional[StrictStr], Field(description="Only the organization with this exact slug.")] = None,
+        slug2: Annotated[Optional[List[List[StrictStr]]], Field(description="Only the organization with this exact slug.")] = None,
         _request_timeout: Union[
             None,
             Annotated[StrictFloat, Field(gt=0)],
@@ -1028,9 +1028,9 @@ class OrganizationApi:
 
         :param page: The collection page number
         :type page: int
-        :param slug: 
+        :param slug: Only the organization with this exact slug.
         :type slug: str
-        :param slug2: 
+        :param slug2: Only the organization with this exact slug.
         :type slug2: List[str]
         :param _request_timeout: timeout setting for this request. If one
                                  number provided, it will be total request
@@ -1088,7 +1088,7 @@ class OrganizationApi:
         _host = None
 
         _collection_formats: Dict[str, str] = {
-            'slug[]': 'multi',
+            'slug[]': 'csv',
         }
 
         _path_params: Dict[str, str] = {}

@@ -285,12 +285,12 @@ with someones_computer_sdk.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = someones_computer_sdk.ApplicationApi(api_client)
     page = 1 # int | The collection page number (optional) (default to 1)
-    slug = 'slug_example' # str |  (optional)
-    slug2 = ['slug_example'] # List[str] |  (optional)
-    organization = 'organization_example' # str |  (optional)
-    organization2 = ['organization_example'] # List[str] |  (optional)
-    organization_slug = 'organization_slug_example' # str |  (optional)
-    organization_slug2 = ['organization_slug_example'] # List[str] |  (optional)
+    slug = 'slug_example' # str | Only applications with this exact slug. (optional)
+    slug2 = ['slug_example'] # List[str] | Only applications with this exact slug. (optional)
+    organization = 'organization_example' # str | Only applications of this organization, by IRI. (optional)
+    organization2 = ['organization_example'] # List[str] | Only applications of this organization, by IRI. (optional)
+    organization_slug = 'organization_slug_example' # str | Only applications of the organization with this exact slug. (optional)
+    organization_slug2 = ['organization_slug_example'] # List[str] | Only applications of the organization with this exact slug. (optional)
 
     try:
         # Retrieves the collection of Application resources.
@@ -309,12 +309,12 @@ with someones_computer_sdk.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **page** | **int**| The collection page number | [optional] [default to 1]
- **slug** | **str**|  | [optional] 
- **slug2** | [**List[str]**](str.md)|  | [optional] 
- **organization** | **str**|  | [optional] 
- **organization2** | [**List[str]**](str.md)|  | [optional] 
- **organization_slug** | **str**|  | [optional] 
- **organization_slug2** | [**List[str]**](str.md)|  | [optional] 
+ **slug** | **str**| Only applications with this exact slug. | [optional] 
+ **slug2** | [**List[str]**](str.md)| Only applications with this exact slug. | [optional] 
+ **organization** | **str**| Only applications of this organization, by IRI. | [optional] 
+ **organization2** | [**List[str]**](str.md)| Only applications of this organization, by IRI. | [optional] 
+ **organization_slug** | **str**| Only applications of the organization with this exact slug. | [optional] 
+ **organization_slug2** | [**List[str]**](str.md)| Only applications of the organization with this exact slug. | [optional] 
 
 ### Return type
 
