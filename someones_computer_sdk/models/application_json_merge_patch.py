@@ -146,9 +146,11 @@ class ApplicationJsonMergePatch(BaseModel):
         * OpenAPI `readOnly` fields are excluded.
         * OpenAPI `readOnly` fields are excluded.
         * OpenAPI `readOnly` fields are excluded.
+        * OpenAPI `readOnly` fields are excluded.
         """
         excluded_fields: Set[str] = set([
             "first_running_at",
+            "legacy_stack_base",
             "icon_key",
             "icon_source",
             "deployments",
